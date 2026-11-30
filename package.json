@@ -1,0 +1,16 @@
+{
+  "name": "UTEPINOS",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "cuenta": "node --env-file=.env server/account.js"
+  },
+  "dependencies": {
+    "mysql2": "3.15.3"
+  }
+}
